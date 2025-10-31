@@ -1,0 +1,47 @@
+#s="Hellow"
+#print(id(s))
+#s=s+"python"
+#print(id)
+
+s="This is python"
+print(s[5])
+print(s[2:6])
+print(s[-3])
+print(s[1:8:2])
+print(s[-1:-5:-1])
+print(s[ ::-1])
+print(s[2: :-1])
+print(s[:-1:3])
+print(s[2:-1:2])
+print(s[-1:-5:-2])
+print(s[-5: : ])
+print()
+print(len(s))
+print(min(s))
+print(max(s))
+print(sorted(s,reverse=True))
+print()
+print(s.lower())
+print(s.upper())
+print(s.title())
+print(s.swapcase())
+print()
+print()
+print(s.count("i"))
+print(s.count("i",4,20))
+print(s.count("is"))
+print()
+print(s.find("ist")) 
+print(s.find("is",4,len(s)))
+print()
+print(s.startswith("Th"))
+print(s.endswith("thon"))
+print(s.startswith("is"))
+print(s.endswith("no"))
+print()
+h="python123"
+print(h.isalnum())
+j="python!"
+print(j.isalnum())
+
+

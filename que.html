@@ -1,0 +1,39 @@
+<!-- write css to perform the task as asked 
+1st add unorderd list with 3 list item
+2nd if direct child of the Ul element is <b> than applied font color blue and font size 20pm
+3rd if direct child of ul element is <li> than item shoub be display in red color and in "smaller" font size  -->
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUE_Solution</title>
+    <style>
+        ul>b {
+            font-size: 20px;
+            color: blue;
+        }
+
+        ul>li {
+            font-size: smaller;
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <ul>
+        <li><b>Abc</b></li>
+        <li><b>PQR</b></li>
+        <b>
+            <li>XYZ</li>
+        </b>
+    </ul>
+</body>
+
+</html>

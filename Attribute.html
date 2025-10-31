@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attribute selector</title>
+    <style>
+        input[type=text]{
+            width: 300px;
+            background-color: lightpink;
+            color: green;
+        }
+        input[type=button]{
+            background-color: yellow;
+            font-size: 30px;
+        }
+        a[target=_blank]{
+            color: violet;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+    <form >
+        firstname:<input type="text"><br>
+        <input type="button" value="submit">
+        <a href="#" target="_blank">
+            link1</a>
+        </a>
+    </form>
+</body>
+</html>
